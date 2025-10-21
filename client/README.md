@@ -1,21 +1,34 @@
 # Fitz - AI Fashion Fit Generator PWA
 
-A beautiful, modern Progressive Web App built with React + Vite that helps users create perfect outfits using AI.
+## 🎉 100% FREE to Run!
+
+A beautiful, modern Progressive Web App built with React + Vite that helps users create perfect outfits using AI - **completely FREE** with no paid services!
 
 ![Tech Stack](https://img.shields.io/badge/React-18-blue)
 ![Vite](https://img.shields.io/badge/Vite-5-purple)
 ![Tailwind](https://img.shields.io/badge/Tailwind-3-cyan)
 ![PWA](https://img.shields.io/badge/PWA-Ready-green)
+![Cost](https://img.shields.io/badge/Cost-FREE-brightgreen)
+
+## 💰 Monthly Cost: $0
+
+- ✅ **Google Gemini AI** - FREE (1M tokens/month)
+- ✅ **Supabase Database** - FREE (500MB + 1GB storage)
+- ✅ **Vercel Hosting** - FREE (100GB bandwidth)
+- ✅ **Stripe Payments** - FREE (only pay when you earn)
+
+**No credit card required. Run this app completely free!**
 
 ## Features
 
 ### Core Functionality
 - 🎨 **Digital Wardrobe** - Upload and organize your clothing items
-- ✨ **AI Outfit Generation** - Get personalized outfit suggestions powered by OpenAI GPT-4
+- ✨ **AI Outfit Generation** - Get personalized outfit suggestions powered by Google Gemini (FREE!)
 - ❤️ **Favorites System** - Save your best outfit combinations
 - 📱 **PWA Support** - Install on any device, works offline
 - 💳 **Stripe Integration** - Premium subscription tiers
 - 🔐 **Secure Authentication** - Supabase auth with row-level security
+- 🖼️ **Image Storage** - Supabase Storage (FREE 1GB included)
 
 ### Technical Highlights
 - **React 18** with modern hooks and patterns
@@ -48,8 +61,8 @@ client/
 │   ├── lib/               # Third-party integrations
 │   │   ├── supabase.js   # Supabase client & helpers
 │   │   ├── stripe.js     # Stripe integration
-│   │   ├── cloudinary.js # Image upload
-│   │   └── openai.js     # AI outfit generation
+│   │   ├── storage.js    # Supabase Storage (FREE)
+│   │   └── gemini.js     # Google Gemini AI (FREE)
 │   ├── store/             # Zustand state management
 │   │   ├── authStore.js
 │   │   ├── wardrobeStore.js
@@ -63,17 +76,18 @@ client/
 
 ## Quick Start
 
-### Prerequisites
+> 📖 **For detailed step-by-step instructions, see [FREE_SETUP_GUIDE.md](./FREE_SETUP_GUIDE.md)**
+
+### Prerequisites (All FREE!)
 - Node.js 18+
 - npm or yarn
-- Supabase account
-- OpenAI API key
-- Cloudinary account
-- Stripe account (for payments)
+- FREE Supabase account (database + storage)
+- FREE Google Gemini API key
+- FREE Stripe account (optional - for payments)
 
 ### Installation
 
-1. **Clone and navigate**
+1. **Install dependencies**
    ```bash
    cd client
    npm install
@@ -84,32 +98,34 @@ client/
    cp .env.example .env.local
    ```
 
-   Fill in your API keys:
+   Fill in your FREE API keys:
    ```env
+   # Get from https://supabase.com (FREE)
    VITE_SUPABASE_URL=your_supabase_url
    VITE_SUPABASE_ANON_KEY=your_supabase_anon_key
-   VITE_OPENAI_API_KEY=your_openai_key
-   VITE_CLOUDINARY_CLOUD_NAME=your_cloud_name
-   VITE_CLOUDINARY_API_KEY=your_api_key
-   VITE_CLOUDINARY_UPLOAD_PRESET=your_preset
+
+   # Get from https://aistudio.google.com/app/apikey (FREE)
+   VITE_GEMINI_API_KEY=your_free_gemini_key
+
+   # Get from https://stripe.com (FREE - optional)
    VITE_STRIPE_PUBLISHABLE_KEY=your_stripe_key
+
    VITE_APP_URL=http://localhost:3000
    ```
 
 3. **Set up Supabase database**
 
-   Run the SQL in `SETUP_COMPLETE.md` to create tables:
-   - user_profiles
-   - items (clothing)
-   - outfits
-   - favorites
+   Follow instructions in [FREE_SETUP_GUIDE.md](./FREE_SETUP_GUIDE.md) to:
+   - Create database tables
+   - Set up storage bucket
+   - Configure RLS policies
 
 4. **Start development server**
    ```bash
    npm run dev
    ```
 
-   App will open at http://localhost:3000
+   App will open at http://localhost:3000 🎉
 
 ## Supabase Setup
 
@@ -219,13 +235,13 @@ npm run lint         # Run ESLint
 
 ### State & Data
 - **Zustand** - Lightweight state management
-- **Supabase** - Backend as a service
+- **Supabase** - Backend as a service (Database + Storage)
 - **React Hot Toast** - Notifications
 
-### AI & Services
-- **OpenAI GPT-4** - Outfit generation
-- **Cloudinary** - Image storage & processing
-- **Stripe** - Payment processing
+### AI & Services (All FREE!)
+- **Google Gemini 1.5 Flash** - FREE AI outfit generation (1M tokens/month)
+- **Supabase Storage** - FREE image storage (1GB included)
+- **Stripe** - Payment processing (free, only pay when you earn)
 
 ### PWA
 - **Vite PWA Plugin** - Service worker generation

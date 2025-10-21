@@ -1,6 +1,6 @@
 import { create } from 'zustand'
 import { db } from '../lib/supabase'
-import { openai } from '../lib/openai'
+import { gemini } from '../lib/gemini'
 
 export const useOutfitsStore = create((set, get) => ({
   outfits: [],
@@ -40,7 +40,7 @@ export const useOutfitsStore = create((set, get) => ({
   generateOutfits: async (items, preferences, userId) => {
     set({ generating: true, error: null })
     try {
-      const suggestions = await openai.generateOutfits(items, preferences)
+      const suggestions = await gemini.generateOutfits(items, preferences)
 
       // Save generated outfits to database
       const savedOutfits = []
